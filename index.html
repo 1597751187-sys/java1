@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Visual Art Gallery - 热量视觉艺术馆</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航区 -->
+    <header class="header">
+        <div class="container">
+            <h1 class="gallery-title">Calorie Visual Art Gallery</h1>
+            <p class="gallery-subtitle">热量视觉艺术馆</p>
+            <nav class="nav">
+                <a href="#gallery" class="nav-link">画廊</a>
+                <a href="#about" class="nav-link">关于</a>
+                <a href="#contact" class="nav-link">联系</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <main class="main">
+        <!-- 文字输入区 -->
+        <section id="input" class="input-section">
+            <div class="container">
+                <h2 class="section-title">创建你的热量艺术</h2>
+                <div class="input-form">
+                    <input type="text" id="foodInput" placeholder="输入食物名称" class="input-field">
+                    <input type="number" id="calorieInput" placeholder="输入热量值" class="input-field">
+                    <button id="createArt" class="create-btn">生成艺术作品</button>
+                </div>
+            </div>
+        </section>
+
+    <!-- 画廊区 -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">展览作品</h2>
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- 展品将通过JavaScript动态生成 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于区 -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">关于艺术馆</h2>
+                <p class="about-text">
+                    Calorie Visual Art Gallery 是一个独特的在线艺术馆，我们将食物的热量值转化为视觉艺术和诗意解读。
+                    每一件展品都代表着一种常见食物，通过抽象艺术作品和富有创意的文字，让您以全新的方式理解和感受"热量"这一概念。
+                </p>
+                <p class="about-text">
+                    我们相信，食物不仅仅是营养的载体，更是生活的一部分。通过这种艺术化的表达，我们希望能让人们更加关注自己的饮食选择，
+                    同时也能欣赏到食物背后蕴含的美学价值。
+                </p>
+            </div>
+        </section>
+
+        <!-- 联系区 -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">联系我们</h2>
+                <p class="contact-text">
+                    如果您对我们的艺术馆有任何建议或想法，欢迎通过以下方式联系我们：
+                </p>
+                <p class="contact-email">
+                    <a href="mailto:contact@caloriegallery.com">contact@caloriegallery.com</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- 展品详情弹窗 -->
+    <div id="exhibitModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- 弹窗内容将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
